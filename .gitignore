@@ -1,0 +1,17 @@
+# Virtual environments
+backend/qenv/
+qenv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary files
+backend/tmp/
+
+# Large datasets
+backend/creditcard.csv
+*.csv
+
+# Archives
+*.zip
